@@ -1,0 +1,6 @@
+query,rows_returned,status
+Q1: Total tweets per sentiment class,3,PASSED
+Q2: Airline with the most negative tweets,6,PASSED
+Q3: Top 5 negative reasons reported by passengers,5,PASSED
+Q4: Positive sentiment percentage per airline,6,PASSED
+Q5: Average sentiment confidence score by sentiment class,3,PASSED
