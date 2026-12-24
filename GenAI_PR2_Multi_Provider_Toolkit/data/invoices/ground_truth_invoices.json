@@ -1,0 +1,158 @@
+[
+  {
+    "file": "invoice_01.png",
+    "vendor": "PixelCraft Studio",
+    "invoice_number": "INV-2026-101",
+    "date": "2026-12-05",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "UI Wireframe Design",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "line_total": 300.0
+      },
+      {
+        "description": "Logo Vector Pack",
+        "quantity": 1,
+        "unit_price": 120.0,
+        "line_total": 120.0
+      }
+    ],
+    "subtotal": 420.0,
+    "tax": 42.0,
+    "total": 462.0,
+    "valid_math": true
+  },
+  {
+    "file": "invoice_02.png",
+    "vendor": "Surat Tech Supplies",
+    "invoice_number": "STS-2026-204",
+    "date": "2026-12-10",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "USB-C Hub 7-in-1",
+        "quantity": 3,
+        "unit_price": 1200.0,
+        "line_total": 3600.0
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 2,
+        "unit_price": 850.0,
+        "line_total": 1700.0
+      },
+      {
+        "description": "HDMI Cable 2m",
+        "quantity": 4,
+        "unit_price": 300.0,
+        "line_total": 1200.0
+      }
+    ],
+    "subtotal": 6500.0,
+    "tax": 1170.0,
+    "total": 7670.0,
+    "valid_math": true
+  },
+  {
+    "file": "invoice_03.png",
+    "vendor": "CloudNest Hosting",
+    "invoice_number": "CNH-8891",
+    "date": "2026-12-12",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "VPS Starter Plan (Monthly)",
+        "quantity": 1,
+        "unit_price": 18.5,
+        "line_total": 18.5
+      },
+      {
+        "description": "Automated Backups",
+        "quantity": 1,
+        "unit_price": 4.5,
+        "line_total": 4.5
+      }
+    ],
+    "subtotal": 23.0,
+    "tax": 2.3,
+    "total": 25.3,
+    "valid_math": true
+  },
+  {
+    "file": "invoice_04.png",
+    "vendor": "GreenLeaf Cafe & Roasters",
+    "invoice_number": "GLC-0452",
+    "date": "2026-12-15",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Cold Brew Coffee",
+        "quantity": 4,
+        "unit_price": 4.5,
+        "line_total": 18.0
+      },
+      {
+        "description": "Veg Club Sandwich",
+        "quantity": 2,
+        "unit_price": 7.25,
+        "line_total": 14.5
+      }
+    ],
+    "subtotal": 32.5,
+    "tax": 2.6,
+    "total": 35.1,
+    "valid_math": true
+  },
+  {
+    "file": "invoice_05.png",
+    "vendor": "BrightBooks Stationery",
+    "invoice_number": "BBS-2026-778",
+    "date": "2026-12-18",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Spiral Notebook A4",
+        "quantity": 5,
+        "unit_price": 140.0,
+        "line_total": 700.0
+      },
+      {
+        "description": "Gel Pen Box (10 pcs)",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "line_total": 300.0
+      }
+    ],
+    "subtotal": 1000.0,
+    "tax": 120.0,
+    "total": 1120.0,
+    "valid_math": true
+  },
+  {
+    "file": "invoice_06_bad_math.png",
+    "vendor": "QuickFix Electronics",
+    "invoice_number": "QFE-9910",
+    "date": "2026-12-20",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Laptop Fan Cleaning",
+        "quantity": 1,
+        "unit_price": 45.0,
+        "line_total": 45.0
+      },
+      {
+        "description": "Thermal Paste Replacement",
+        "quantity": 1,
+        "unit_price": 25.0,
+        "line_total": 25.0
+      }
+    ],
+    "subtotal": 70.0,
+    "tax": 7.0,
+    "total": 82.0,
+    "valid_math": false
+  }
+]

@@ -1,0 +1,21 @@
+# Secrets & environment files (NEVER commit .env!)
+.env
+.env
+!.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

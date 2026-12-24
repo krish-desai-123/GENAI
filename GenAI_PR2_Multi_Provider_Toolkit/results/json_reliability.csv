@@ -1,0 +1,4 @@
+provider,mode,runs,parse_success_pct,schema_valid_pct
+groq,prompt_only,20,0.0,0.0
+groq,json_object_mode,20,0.0,0.0
+gemini,json_object_mode,20,100.0,100.0

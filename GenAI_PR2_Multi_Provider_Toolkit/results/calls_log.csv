@@ -1,0 +1,156 @@
+timestamp,provider,model,task,input_tokens,output_tokens,total_tokens,latency_sec,est_cost_usd,success,retries,error
+2026-12-24 20:41:34,gemini,gemini-3.5-flash-lite,task1_token_study,18,1,19,3.347,3e-06,True,0,
+2026-12-24 20:41:34,groq,llama-3.3-70b-versatile,task1_token_study,0,0,0,0.093,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:41:35,gemini,gemini-3.5-flash-lite,task1_token_study,23,1,24,0.875,4e-06,True,0,
+2026-12-24 20:41:35,groq,llama-3.3-70b-versatile,task1_token_study,0,0,0,0.084,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:41:39,gemini,gemini-3.5-flash-lite,task1_token_study,40,1,41,2.895,7e-06,True,0,
+2026-12-24 20:41:39,groq,llama-3.3-70b-versatile,task1_token_study,0,0,0,0.098,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:41:40,gemini,gemini-3.5-flash-lite,task1_token_study,36,1,37,0.816,6e-06,True,0,
+2026-12-24 20:41:40,groq,llama-3.3-70b-versatile,task1_token_study,0,0,0,0.074,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:41:41,gemini,gemini-3.5-flash-lite,task1_token_study,18,1,19,0.494,3e-06,True,0,
+2026-12-24 20:41:41,groq,llama-3.3-70b-versatile,task1_token_study,0,0,0,0.072,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:07,groq,llama-3.3-70b-versatile,stateless_test,0,0,0,0.065,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:07,groq,llama-3.3-70b-versatile,stateless_test,0,0,0,0.102,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:07,groq,llama-3.3-70b-versatile,multiturn_trim,0,0,0,0.063,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:07,groq,llama-3.3-70b-versatile,multiturn_trim,0,0,0,0.068,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:08,groq,llama-3.3-70b-versatile,multiturn_trim,0,0,0,0.073,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:08,groq,llama-3.3-70b-versatile,multiturn_trim,0,0,0,0.085,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:09,groq,llama-3.3-70b-versatile,multiturn_trim,0,0,0,0.068,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:09,groq,llama-3.3-70b-versatile,multiturn_trim,0,0,0,0.058,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:25,gemini,gemini-3.5-flash-lite,latency_bench,9,32,41,4.772,2.1e-05,True,0,
+2026-12-24 20:42:29,gemini,gemini-3.5-flash-lite,latency_bench,10,76,86,3.895,4.7e-05,True,0,
+2026-12-24 20:42:31,gemini,gemini-3.5-flash-lite,latency_bench,6,76,82,1.153,4.7e-05,True,0,
+2026-12-24 20:42:34,gemini,gemini-3.5-flash-lite,latency_bench,10,84,94,3.272,5.2e-05,True,0,
+2026-12-24 20:42:36,gemini,gemini-3.5-flash-lite,latency_bench,10,76,86,0.916,4.7e-05,True,0,
+2026-12-24 20:42:36,groq,llama-3.3-70b-versatile,latency_bench,0,0,0,0.094,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:37,groq,llama-3.3-70b-versatile,latency_bench,0,0,0,0.087,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:37,groq,llama-3.3-70b-versatile,latency_bench,0,0,0,0.066,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:38,groq,llama-3.3-70b-versatile,latency_bench,0,0,0,0.492,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:39,groq,llama-3.3-70b-versatile,latency_bench,0,0,0,0.081,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:39,groq,llama-3.3-70b-versatile,chat_stream,0,0,0,0.073,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:40,groq,llama-3.3-70b-versatile,task4_messy_notes,0,0,0,0.213,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:40,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.065,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:40,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.095,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:41,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.091,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:41,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.083,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:42,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.101,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:42,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.074,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:43,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.094,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:43,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.093,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:43,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.076,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:44,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.292,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:45,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.062,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:45,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.06,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:45,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.087,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:46,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.067,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:46,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.059,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:47,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.067,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:47,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.068,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:47,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.101,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:48,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.081,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:48,groq,llama-3.3-70b-versatile,task4_prompt_only,0,0,0,0.069,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:49,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.092,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:49,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.075,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:50,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.071,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:50,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.074,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:51,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.079,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:51,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.083,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:51,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.069,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:52,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.07,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:52,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.091,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:53,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.083,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:53,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.071,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:54,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.097,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:54,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.107,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:54,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.07,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:55,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.12,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:56,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.267,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:56,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.083,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:56,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.06,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:57,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.055,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:57,groq,llama-3.3-70b-versatile,task4_json_object_mode,0,0,0,0.093,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:42:59,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,68,99,1.644,4.5e-05,True,0,
+2026-12-24 20:43:02,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,70,101,2.024,4.7e-05,True,0,
+2026-12-24 20:43:03,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,66,97,0.945,4.4e-05,True,0,
+2026-12-24 20:43:07,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,65,96,3.578,4.4e-05,True,0,
+2026-12-24 20:43:08,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,65,96,0.9,4.4e-05,True,0,
+2026-12-24 20:43:10,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,61,92,1.516,4.1e-05,True,0,
+2026-12-24 20:43:13,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,66,97,2.656,4.4e-05,True,0,
+2026-12-24 20:43:15,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,65,96,1.472,4.4e-05,True,0,
+2026-12-24 20:43:17,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,61,92,2.173,4.1e-05,True,0,
+2026-12-24 20:43:19,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,66,97,0.908,4.4e-05,True,0,
+2026-12-24 20:43:22,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,66,97,3.181,4.4e-05,True,0,
+2026-12-24 20:43:23,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,68,99,1.001,4.5e-05,True,0,
+2026-12-24 20:43:27,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,61,92,3.58,4.1e-05,True,0,
+2026-12-24 20:43:32,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,68,99,3.774,4.5e-05,True,0,
+2026-12-24 20:43:36,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,64,95,3.664,4.3e-05,True,0,
+2026-12-24 20:43:38,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,69,100,2.358,4.6e-05,True,0,
+2026-12-24 20:43:41,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,69,100,2.429,4.6e-05,True,0,
+2026-12-24 20:43:44,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,66,97,2.86,4.4e-05,True,0,
+2026-12-24 20:43:48,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,66,97,3.233,4.4e-05,True,0,
+2026-12-24 20:43:49,gemini,gemini-3.5-flash-lite,task4_json_object_mode,31,68,99,0.938,4.5e-05,True,0,
+2026-12-24 20:43:50,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.223,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:51,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.197,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:51,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.232,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:52,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.222,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:52,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.174,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:53,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.241,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:54,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.204,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:54,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.226,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:55,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.268,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:55,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.208,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:56,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.206,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:56,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.237,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:57,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.236,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:58,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.253,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:58,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.247,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:59,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.19,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:43:59,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.232,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:00,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.239,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:01,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.228,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:01,groq,llama-3.3-70b-versatile,task5_retry_study,0,0,0,0.284,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:02,groq,llama-3.3-70b-versatile,task6_tones,0,0,0,0.06,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:03,groq,llama-3.3-70b-versatile,task6_tones,0,0,0,0.093,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:03,groq,llama-3.3-70b-versatile,task6_tones,0,0,0,0.071,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:03,groq,llama-3.3-70b-versatile,task6_tones,0,0,0,0.076,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:04,groq,llama-3.3-70b-versatile,task6_tones,0,0,0,0.117,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:04,groq,llama-3.3-70b-versatile,task6_tones,0,0,0,0.067,0.0,False,0,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:05,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.258,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:05,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.263,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:06,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.232,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:07,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.254,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:07,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.227,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:08,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.229,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:08,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.252,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:09,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.24,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:10,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.221,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:10,groq,llama-3.3-70b-versatile,task6_sentiment,0,0,0,0.211,0.0,False,2,Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.
+2026-12-24 20:44:13,gemini,gemini-3.5-flash-lite,task6_trans,19,16,35,1.975,1.2e-05,True,0,
+2026-12-24 20:44:15,gemini,gemini-3.5-flash-lite,task6_trans,26,28,54,1.955,2.1e-05,True,0,
+2026-12-24 20:44:15,gemini,gemini-3.5-flash-lite,task6_trans,37,13,50,0.93,1.3e-05,True,0,
+2026-12-24 20:44:19,gemini,gemini-3.5-flash-lite,task6_trans,19,14,33,3.318,1.1e-05,True,0,
+2026-12-24 20:44:21,gemini,gemini-3.5-flash-lite,task6_trans,23,25,48,1.79,1.8e-05,True,0,
+2026-12-24 20:44:22,gemini,gemini-3.5-flash-lite,task6_trans,35,12,47,1.183,1.2e-05,True,0,
+2026-12-24 20:44:24,gemini,gemini-3.5-flash-lite,task6_trans,19,28,47,1.424,2e-05,True,0,
+2026-12-24 20:44:26,gemini,gemini-3.5-flash-lite,task6_trans,38,30,68,2.285,2.4e-05,True,0,
+2026-12-24 20:44:27,gemini,gemini-3.5-flash-lite,task6_trans,39,12,51,0.79,1.3e-05,True,0,
+2026-12-24 20:44:28,gemini,gemini-3.5-flash-lite,task6_trans,19,14,33,0.809,1.1e-05,True,0,
+2026-12-24 20:44:30,gemini,gemini-3.5-flash-lite,task6_trans,0,0,0,1.838,0.0,False,0,Rate limit hit (429). Please wait 15–30 seconds or switch provider in the sidebar. Details: Error code: 429
+2026-12-24 20:44:34,gemini,gemini-3.5-flash-lite,task6_trans,11,12,23,3.554,9e-06,True,0,
+2026-12-24 20:44:36,gemini,gemini-3.5-flash-lite,task6_trans,20,25,45,1.657,1.8e-05,True,0,
+2026-12-24 20:44:39,gemini,gemini-3.5-flash-lite,task6_trans,34,28,62,2.989,2.2e-05,True,0,
+2026-12-24 20:44:40,gemini,gemini-3.5-flash-lite,task6_trans,38,16,54,1.021,1.5e-05,True,0,
+2026-12-24 20:44:41,cloudflare,@cf/black-forest-labs/flux-1-schnell,image_gen,0,0,0,0.0,0.0,False,0,Missing CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN in .env
+2026-12-24 20:44:41,cloudflare,@cf/black-forest-labs/flux-1-schnell,image_gen,0,0,0,0.0,0.0,False,0,Missing CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN in .env
+2026-12-24 20:44:41,cloudflare,@cf/black-forest-labs/flux-1-schnell,image_gen,0,0,0,0.0,0.0,False,0,Missing CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN in .env
+2026-12-24 20:44:44,gemini,gemini-3.5-flash-lite,task9_invoice_bench,1872,226,2098,2.465,0.000416,True,0,
+2026-12-24 20:44:46,gemini,gemini-3.5-flash-lite,task9_invoice_bench,1872,293,2165,1.85,0.000457,True,0,
+2026-12-24 20:44:50,gemini,gemini-3.5-flash-lite,task9_invoice_bench,1872,216,2088,3.515,0.00041,True,0,
+2026-12-24 20:44:54,gemini,gemini-3.5-flash-lite,task9_invoice_bench,1872,217,2089,3.041,0.000411,True,0,
+2026-12-24 20:44:57,gemini,gemini-3.5-flash-lite,task9_invoice_bench,1872,234,2106,3.263,0.000421,True,0,
+2026-12-24 20:45:04,gemini,gemini-3.5-flash-lite,task9_invoice_bench,4092,460,4552,5.764,0.00089,True,1,
+2026-12-24 20:46:48,gemini,gemini-3.5-flash-lite,terminal_chat_stream,0,9,9,2.336,5e-06,True,0,
+2026-12-24 20:47:07,gemini,gemini-3.5-flash-lite,terminal_chat_stream,0,12,12,6.227,7e-06,True,0,
+2026-12-24 20:47:30,gemini,gemini-3.5-flash-lite,terminal_chat_stream,0,28,28,0.592,1.7e-05,True,0,
+2026-12-24 20:47:57,gemini,gemini-3.5-flash-lite,terminal_chat_stream,0,21,21,1.896,1.3e-05,True,0,
+2026-12-24 20:48:21,gemini,gemini-3.5-flash-lite,whatsapp_reply,488,163,651,2.595,0.000171,True,0,

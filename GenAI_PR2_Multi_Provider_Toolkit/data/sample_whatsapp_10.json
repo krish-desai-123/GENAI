@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "sender": "Aarav (Friend)",
+    "language": "Hinglish",
+    "message": "Bhai kal 9 baje demo hai, PPT ready hai kya? Thoda tension ho raha hai."
+  },
+  {
+    "id": 2,
+    "sender": "Neha (Classmate)",
+    "language": "English",
+    "message": "Hey! Could you please share the Python notes from today's lecture?"
+  },
+  {
+    "id": 3,
+    "sender": "Rohan (Client)",
+    "language": "English",
+    "message": "The website looks awesome, thank you for delivering it two days early!"
+  },
+  {
+    "id": 4,
+    "sender": "Priya (Manager)",
+    "language": "English",
+    "message": "Can we move our 4 PM sync to 5:30 PM today?"
+  },
+  {
+    "id": 5,
+    "sender": "Kunal (Friend)",
+    "language": "Hinglish",
+    "message": "Yaar movie ka plan cancel ho gaya, traffic bahut zyada hai."
+  },
+  {
+    "id": 6,
+    "sender": "Meera (Colleague)",
+    "language": "English",
+    "message": "The API keeps throwing 429 rate limit errors during testing, not sure why."
+  },
+  {
+    "id": 7,
+    "sender": "Dev (Family)",
+    "language": "Gujarati",
+    "message": "Saanje ghare jaldi aavje, badha sathe jamvanu che."
+  },
+  {
+    "id": 8,
+    "sender": "Sanya (Classmate)",
+    "language": "Hinglish",
+    "message": "Awesome job on PR 1! Tumhara Streamlit dashboard mast laga."
+  },
+  {
+    "id": 9,
+    "sender": "Vikram (Client)",
+    "language": "English",
+    "message": "We noticed a wrong total on the draft invoice, please check and resend."
+  },
+  {
+    "id": 10,
+    "sender": "Ananya (Friend)",
+    "language": "Hindi",
+    "message": "Kal subah library mein milte hain, saath mein exam ki tayari karenge."
+  }
+]

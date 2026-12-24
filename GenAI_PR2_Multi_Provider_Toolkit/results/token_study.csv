@@ -1,0 +1,6 @@
+script_type,char_count,tiktoken_tokens,chars_per_token,gemini_prompt_tokens,groq_prompt_tokens
+English,77,11,7.0,18,0
+Hindi,87,29,3.0,23,0
+Gujarati,90,30,3.0,40,0
+Python Code,72,25,2.88,36,0
+Emoji,10,18,0.56,18,0

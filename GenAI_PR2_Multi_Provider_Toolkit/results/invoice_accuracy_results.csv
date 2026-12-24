@@ -1,0 +1,7 @@
+file,status,extracted_vendor,extracted_total,gt_total,retries
+invoice_01.png,VALIDATED,PixelCraft Studio,462.0,462.0,0
+invoice_02.png,VALIDATED,Surat Tech Supplies,7670.0,7670.0,0
+invoice_03.png,VALIDATED,CloudNest Hosting,25.3,25.3,0
+invoice_04.png,VALIDATED,GreenLeaf Cafe & Roasters,35.1,35.1,0
+invoice_05.png,VALIDATED,BrightBooks Stationery,1120.0,1120.0,0
+invoice_06_bad_math.png,VALIDATED,QuickFix Electronics,82.0,82.0,1
