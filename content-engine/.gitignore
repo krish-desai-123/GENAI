@@ -1,0 +1,7 @@
+.env
+content_output/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+audio/*
+!audio/README.txt
